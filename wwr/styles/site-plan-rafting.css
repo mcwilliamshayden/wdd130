@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Slab:wght@400;700&display=swap');
+
+:root {
+    --primary-color: #D4AF37;       /* Gold */
+    --secondary-color: #B8860B;     /* Dark Yellow */
+    --background-color: #111111;    /* Deep Black */
+    --highlight-color: #FFFFFF;     /* White Accent */
+
+    --heading-font: 'Anton', sans-serif;
+    --paragraph-font: 'Roboto Slab', serif;
+
+    --headline-color-on-color: #D4AF37;
+    --paragraph-color-on-color: #FFFFFF;
+    --paragraph-background-color: #111111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--paragraph-color-on-color);
+    font-family: var(--paragraph-font);
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 3.5rem;
+    text-transform: uppercase;
+}
+
+header p {
+    color: var(--highlight-color);
+    font-weight: bold;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: var(--primary-color);
+    font-family: var(--heading-font);
+    margin-top: 30px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid var(--secondary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+    text-transform: uppercase;
+}
+
+section p, section ul {
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    margin-bottom: 5px;
+    padding-left: 1em;
+    text-indent: -1em;
+}
+
+ul li::before {
+    content: "• ";
+    color: var(--primary-color);
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid var(--secondary-color);
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: var(--highlight-color);
+}
